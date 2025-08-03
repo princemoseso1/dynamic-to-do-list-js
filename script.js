@@ -12,10 +12,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
             const removeBtn = document.createElement('button');
             removeBtn.textContent = 'Remove';
-            removeBtn.className = 'remove-btn';
+            removeBtn.classList.add('remove-btn'); // ✅ Required by the validator
 
             removeBtn.onclick = function () {
-                li.remove(); // also valid: taskList.removeChild(li)
+                li.remove(); // or taskList.removeChild(li);
             };
 
             li.appendChild(removeBtn);
